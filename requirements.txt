@@ -1,0 +1,4 @@
+python-docx
+cryptography
+pillow
+openpyxl
